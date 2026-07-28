@@ -21,6 +21,7 @@
         "@aws-sdk/s3-request-presigner": "^3.1093.0",
         "@photo-sphere-viewer/core": "5.14.1",
         "@tanstack/react-query": "^5.100.9",
+        "@vercel/analytics": "^2.0.1",
         "antd": "^6.4.2",
         "axios": "^1.16.0",
         "clsx": "^2.1.1",
